@@ -1,2 +1,3 @@
-stream lit
+streamlit
 pandas
+streamlit-mic-recorder
